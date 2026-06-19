@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>bootstrap</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="./css/main.css" />
+  </head>
+  <body>
+    <section class="hero-img position-relative">
+      <header class="position-absolute top-0 start-0 w-100 p-3">
+        <nav class="container bg-white p-3 navigation">
+          <ul class="d-flex justify-content-between align-items-center nav-listt">
+            <li><a class="text-primary" href="#">Home</a></li>
+            <li><a class="text-secondary" href="#">About</a></li>
+            <li><a class="text-secondary" href="#">Newsletter</a></li>
+            <li>
+              <a href="#">
+                <img src="./images/hotel-logo.svg" alt="logo" />
+              </a>
+            </li>
+            <li><a class="text-secondary" href="#">Rooms</a></li>
+            <li><a class="text-secondary" href="#">Services</a></li>
+            <li><a class="text-secondary" href="#">Pricing</a></li>
+          </ul>
+          <div class="burger-bar">
+            <img class="bbar" src="./images/burger-bar.svg" alt="burgerbar">
+          </div>
+        </nav>
+
+      </header>
+      <div class="text-block d-flex align-items-end p-5">
+        <h1 class="text-white fw-bold">
+          Discover Extraordinary <br />
+          Comfort in Hotels
+        </h1>
+      </div>
+    </section>
+    <section class="services">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-md-5">
+            <div class="position-relative">
+              <img
+                class="w-100 big-card"
+                src="./images/rooms.png"
+                alt="rooms"
+              />
+              <div class="position-absolute bottom-0 p-5">
+                <h3 class="text-white service-txt">Rooms</h3>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-7">
+            <div class="row g-4">
+              <div class="col-md-6">
+                <div class="position-relative">
+                  <img class="w-100" src="./images/dining.png" alt="dining" />
+                  <div class="position-absolute bottom-0 p-5">
+                    <h3 class="text-white service-txt">Dining</h3>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="position-relative">
+                  <img
+                    class="w-100"
+                    src="./images/meetings.png"
+                    alt="meetings"
+                  />
+                  <div class="position-absolute bottom-0 p-5">
+                    <h3 class="text-white service-txt">
+                      Conferences & Meetings
+                    </h3>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="position-relative">
+                  <img
+                    class="w-100"
+                    src="./images/services.png"
+                    alt="services"
+                  />
+                  <div class="position-absolute bottom-0 p-5">
+                    <h3 class="text-white service-txt">Service & Facilities</h3>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="position-relative">
+                  <img
+                    class="w-100"
+                    src="./images/wedding.png"
+                    alt="wedding-services"
+                  />
+                  <div class="position-absolute bottom-0 p-5">
+                    <h3 class="text-white service-txt">Wedding Package</h3>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="container py-5 mb-5">
+      <div class="d-flex justify-content-between g-3 align-items-center mb-4">
+        <div>
+          <h5 class="text-primary mb-4 blue-txt">Special Offers</h5>
+          <h2 class="fw-bold mb-4 best-offer">Best offer of the month</h2>
+          <p class="text-secondary mb-5">
+            Experience Fantastic Benefits and Obtain Better Rates When You Make
+            a Direct Booking on Our Official Website
+          </p>
+        </div>
+        <a href="#" class="text-primary fw-bold view-all">View all</a>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="bg-white p-3 offer-card">
+            <img class="w-100" src="./images/honeymoon.png" alt="honeymoon" />
+            <p class="text-secondary my-2">Room</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <h3 class="fw-bold card-h mb-4">Honeymoon</h3>
+              <img src="./images/people.svg" alt="people-icon" />
+            </div>
+            <p class="mb-4">
+              Indulge in a Memorable One-Time Romantic Dinner for Two
+            </p>
+            <h4 class="fw-bold fs-3 mb-5">$699 /night</h4>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="bg-white p-3 offer-card">
+            <img class="w-100" src="./images/meetingroom.png" alt="meetings" />
+            <p class="text-secondary my-2">Room</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <h3 class="fw-bold card-h mb-4">Meetings</h3>
+              <img src="./images/people.svg" alt="people-icon" />
+            </div>
+            <p class="mb-4">
+              Experience an Exclusively Private Environment to Boost Your
+              Productivity
+            </p>
+            <h4 class="fw-bold fs-3 mb-5">$999 /night</h4>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="bg-white p-3 offer-card">
+            <img
+              class="w-100"
+              src="./images/romantic-dining.png"
+              alt="dining"
+            />
+            <p class="text-secondary my-2">Dining</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <h3 class="fw-bold card-h mb-4">Romantic Dining</h3>
+              <img src="./images/people.svg" alt="people-icon" />
+            </div>
+            <p class="mb-4">
+              Indulge in a Memorable One-Time Romantic Dinner for Two
+            </p>
+            <h4 class="fw-bold fs-3 mb-5">$449 /table</h4>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer class="footer-bg text-white py-5">
+      <div class="container footer-listt d-flex justify-content-between align-items-center">
+        <div class="row g-5 align-items-center">
+          <div class="col-md-6">
+            <h3 class="text-white fs-2 mb-4">Newsletter & Special Promo</h3>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="text-center mb-4">
+              <img
+                src="./images/logo-white.png"
+                alt="Hotel Logo"
+                class="footer-logo"
+              />
+            </div>
+
+            <div class="row footer-links ">
+              <div class="col-4">
+                <ul class="">
+                  <li>
+                    <a
+                      href="#"
+                      class="text-white mb-3"
+                      >About us</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="#"
+                      class="text-white mb-3"
+                      >Contact</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="#"
+                      class="text-white "
+                      >Location</a
+                    >
+                  </li>
+                </ul>
+              </div>
+
+              <div class="col-4">
+                <ul class="list-unstyled p-0 m-0">
+                  <li>
+                    <a
+                      href="#"
+                      class="text-white mb-3 "
+                      >FAQ</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="#"
+                      class="text-white mb-3 "
+                      >Term of Use</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="#"
+                      class="text-white "
+                      >Privacy Policy</a
+                    >
+                  </li>
+                </ul>
+              </div>
+
+              <div class="col-4">
+                <ul class="">
+                  <li>
+                    <a
+                      href="#"
+                      class="text-white mb-3 "
+                      >Services & Facilities</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="#"
+                      class="text-white mb-3 "
+                      >Careers</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="#"
+                      class="text-white"
+                      >How to book</a
+                    >
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
